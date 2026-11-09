@@ -29,7 +29,7 @@ export default function ArticleCard({ article }: { article: Post }) {
         </div>
         <div
           className={
-            "absolute inset-0 bg-linear-to-b from-transparent to-background"
+            "absolute inset-0 bg-linear-to-b from-transparent to-background/75"
           }
         />
         <div
