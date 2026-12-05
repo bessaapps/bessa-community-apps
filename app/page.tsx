@@ -1,9 +1,5 @@
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import Work1 from "@/assets/images/mockups/work-1.png";
-import Work2 from "@/assets/images/mockups/work-2.png";
-import Work3 from "@/assets/images/mockups/work-3.png";
-import Work4 from "@/assets/images/mockups/work-4.png";
 import Me from "@/assets/images/me.png";
 import Image from "next/image";
 import ProcessSection from "../components/sections/ProcessSection";
@@ -12,7 +8,8 @@ import {
   BOOKING_LINK,
   BREADCRUMB_LIST,
   FAQ_PAGE,
-  PROFESSIONAL_SERVICE
+  PROFESSIONAL_SERVICE,
+  WORKS
 } from "@/lib/constants";
 import { Graph } from "schema-dts";
 import ArticleCard from "@/components/ArticleCard";
@@ -28,51 +25,6 @@ import Section from "../components/sections/Section";
 import Work from "@/components/Work";
 
 export default async function Home() {
-  const WORKS = [
-    {
-      name: "AS/400 App",
-      image: Work1,
-      tags: [
-        "Expo",
-        "React Native",
-        "React Native Reanimated",
-        "In-App Purchases",
-        "Strapi"
-      ]
-    },
-    {
-      name: "Bessa",
-      image: Work2,
-      tags: [
-        "Expo",
-        "React Native",
-        "In-App Purchases",
-        "Lottie",
-        "Websockets",
-        "Push Notifications",
-        "Postgres"
-      ]
-    },
-    {
-      name: "GrindGuide",
-      href: "https://getgrindguide.com",
-      image: Work3,
-      tags: [
-        "Expo",
-        "React Native",
-        "In-App Purchases",
-        "Push Notifications",
-        "Postgres"
-      ]
-    },
-    {
-      name: "Magic Hands",
-      href: "https://magichandsco.com",
-      image: Work4,
-      tags: ["Next.js", "React"]
-    }
-  ];
-
   const response = await fetch(
     "https://cms.bessaapps.com/wp-json/wp/v2/posts?categories=3&per_page=3&_embed",
     { next: { revalidate: 3600 } }

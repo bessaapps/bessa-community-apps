@@ -42,7 +42,7 @@ export default async function Services({ hiddenId }: { hiddenId?: number }) {
                   />
                   <div
                     className={
-                      "absolute inset-0 bg-linear-to-b from-transparent to-background"
+                      "absolute inset-0 bg-linear-to-b from-transparent via-transparent to-background"
                     }
                   />
                   <div

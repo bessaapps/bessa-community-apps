@@ -7,6 +7,10 @@ import {
   Question,
   Service
 } from "schema-dts";
+import Work1 from "@/assets/images/mockups/work-1.png";
+import Work2 from "@/assets/images/mockups/work-2.png";
+import Work3 from "@/assets/images/mockups/work-3.png";
+import Work4 from "@/assets/images/mockups/work-4.png";
 
 const BUSINESS_NAME = "Bessa Community Apps";
 export const KEYWORD = "Mobile Development and Consulting";
@@ -47,6 +51,51 @@ export const FAQS = {
   "Will you sign a non-disclosure agreement (NDA)?":
     "Yes, of course! Your ideas are your own. I’m just here to help turn your ideas into an impactful app that you own, profit from, and can be proud of."
 };
+
+export const WORKS = [
+  {
+    name: "AS/400 App",
+    image: Work1,
+    tags: [
+      "Expo",
+      "React Native",
+      "React Native Reanimated",
+      "In-App Purchases",
+      "Strapi"
+    ]
+  },
+  {
+    name: "Bessa",
+    image: Work2,
+    tags: [
+      "Expo",
+      "React Native",
+      "In-App Purchases",
+      "Lottie",
+      "Websockets",
+      "Push Notifications",
+      "Postgres"
+    ]
+  },
+  {
+    name: "GrindGuide",
+    href: "https://getgrindguide.com",
+    image: Work3,
+    tags: [
+      "Expo",
+      "React Native",
+      "In-App Purchases",
+      "Push Notifications",
+      "Postgres"
+    ]
+  },
+  {
+    name: "Magic Hands",
+    href: "https://magichandsco.com",
+    image: Work4,
+    tags: ["Next.js", "React"]
+  }
+];
 
 export const METADATA: Metadata = {
   title: TITLE,
