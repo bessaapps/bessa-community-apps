@@ -15,12 +15,12 @@ export default function CTASection() {
         <div className={"max-w-7xl py-16 sm:py-32 px-4 sm:px-8"}>
           <div
             className={
-              "text-accent-foreground text-4xl sm:text-6xl leading-[1.2] mb-4"
+              "text-primary-foreground text-4xl sm:text-6xl leading-[1.2] mb-4"
             }
           >
             Stop dreaming, start launching.
           </div>
-          <p className={"text-accent-foreground sm:text-xl"}>
+          <p className={"text-primary-foreground sm:text-xl"}>
             Ready to transform your vision into a cross-platform reality? Book a
             call to discuss your project goals, timelines, and how we can bring
             your app to life on iOS, Android, and the web.
@@ -34,14 +34,16 @@ export default function CTASection() {
               >
                 <Button
                   size={"lg"}
-                  className={"bg-background hover:bg-background cursor-pointer"}
+                  className={
+                    "bg-background hover:bg-background text-primary cursor-pointer"
+                  }
                 >
                   <AiOutlineCalendar className="size-4" />
                   Book a Call
                 </Button>
               </Link>
             </div>
-            <p className={"text-accent-foreground"}>
+            <p className={"text-primary-foreground"}>
               <Link href={"mailto:topher@bessaapps.com"}>
                 topher@bessaapps.com
               </Link>
@@ -53,7 +55,7 @@ export default function CTASection() {
               title={"LinkedIn"}
               target={"_blank"}
               rel={"noopener noreferrer"}
-              className={"text-accent-foreground"}
+              className={"text-primary-foreground"}
             >
               <BsLinkedin className={"text-xl"} />
             </Link>
@@ -62,7 +64,7 @@ export default function CTASection() {
               title={"GitHub"}
               target={"_blank"}
               rel={"noopener noreferrer"}
-              className={"text-accent-foreground"}
+              className={"text-primary-foreground"}
             >
               <BsGithub className={"text-xl"} />
             </Link>
@@ -71,12 +73,12 @@ export default function CTASection() {
               title={"X"}
               target={"_blank"}
               rel={"noopener noreferrer"}
-              className={"text-accent-foreground"}
+              className={"text-primary-foreground"}
             >
               <BsTwitterX className={"text-xl"} />
             </Link>
           </div>
-          <p className={"text-sm text-right accent-muted"}>
+          <p className={"text-sm text-right text-primary-foreground/50"}>
             &copy; Copyright{" "}
             <Link href={"/public"} title={`${KEYWORD} - ${TITLE}`}>
               Bessa Community Apps, LLC
