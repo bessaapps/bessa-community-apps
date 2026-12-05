@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Work1 from "@/assets/images/mockups/work-1.png";
 import Work2 from "@/assets/images/mockups/work-2.png";
+import Work3 from "@/assets/images/mockups/work-3.png";
+import Work4 from "@/assets/images/mockups/work-4.png";
 import Me from "@/assets/images/me.png";
 import Image from "next/image";
 import ProcessSection from "../components/sections/ProcessSection";
@@ -28,7 +30,6 @@ export default async function Home() {
   const WORKS = [
     {
       name: "AS/400 App",
-      href: "https://as400app.com",
       image: Work1,
       tags: [
         "Expo",
@@ -40,16 +41,34 @@ export default async function Home() {
     },
     {
       name: "Bessa",
-      href: "https://getbessa.com",
       image: Work2,
       tags: [
         "Expo",
         "React Native",
+        "In-App Purchases",
         "Lottie",
         "Websockets",
         "Push Notifications",
         "Postgres"
       ]
+    },
+    {
+      name: "GrindGuide",
+      href: "https://getgrindguide.com",
+      image: Work3,
+      tags: [
+        "Expo",
+        "React Native",
+        "In-App Purchases",
+        "Push Notifications",
+        "Postgres"
+      ]
+    },
+    {
+      name: "Magic Hands",
+      href: "https://magichandsco.com",
+      image: Work4,
+      tags: ["Next.js", "React"]
     }
   ];
 
@@ -118,7 +137,7 @@ export default async function Home() {
               />
               <div
                 className={
-                  "absolute inset-0 bg-linear-to-b from-transparent to-background"
+                  "absolute inset-0 bg-linear-to-b from-transparent via-transparent to-background"
                 }
               />
               <div
@@ -127,7 +146,7 @@ export default async function Home() {
                 }
               >
                 <p className={"text-accent-foreground font-semibold"}>{name}</p>
-                <p>
+                <p className={"line-clamp-1"}>
                   {tags.map((tag: string, index: number) => (
                     <span key={index}>
                       {tag}
