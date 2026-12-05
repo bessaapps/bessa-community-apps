@@ -25,6 +25,7 @@ import {
   TbBrandTypescript
 } from "react-icons/tb";
 import Section from "../components/sections/Section";
+import Work from "@/components/Work";
 
 export default async function Home() {
   const WORKS = [
@@ -122,40 +123,14 @@ export default async function Home() {
       <Section id={"works"}>
         <h2 className={"text-4xl font-bold mx-4 mb-8"}>Pinned Projects</h2>
         <div className={"grid grid-cols-1 sm:grid-cols-2 gap-4"}>
-          {WORKS.map(({ name, href, image, tags }) => (
-            <div
-              key={href}
-              className={
-                "bg-card relative max-w-full h-full aspect-square rounded-2xl"
-              }
-            >
-              <Image
-                src={image}
-                alt={name}
-                className={"h-full w-full object-contain p-8 sm:p-16"}
-                sizes={"(max-width: 640px) 100vw, 626px"}
-              />
-              <div
-                className={
-                  "absolute inset-0 bg-linear-to-b from-transparent via-transparent to-background"
-                }
-              />
-              <div
-                className={
-                  "absolute bg-transparent top-0 flex flex-col justify-end h-full p-4"
-                }
-              >
-                <p className={"text-accent-foreground font-semibold"}>{name}</p>
-                <p className={"line-clamp-1"}>
-                  {tags.map((tag: string, index: number) => (
-                    <span key={index}>
-                      {tag}
-                      {index < tags.length - 1 && <span> &middot; </span>}
-                    </span>
-                  ))}
-                </p>
-              </div>
-            </div>
+          {WORKS.map(({ name, href, image, tags }, index) => (
+            <Work
+              key={index}
+              name={name}
+              href={href}
+              image={image}
+              tags={tags}
+            />
           ))}
         </div>
       </Section>
